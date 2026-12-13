@@ -1,0 +1,419 @@
+{
+  "n_per_severity": 8,
+  "severities": [
+    "light",
+    "medium",
+    "heavy"
+  ],
+  "methods": {
+    "otsu": {
+      "light": {
+        "raw": {
+          "F-measure": 63.709,
+          "Precision": 48.481,
+          "Recall": 98.931,
+          "PSNR": 11.534,
+          "DRD": 19.292,
+          "NRM": 0.05
+        },
+        "pipeline": {
+          "F-measure": 87.336,
+          "Precision": 79.134,
+          "Recall": 97.449,
+          "PSNR": 17.258,
+          "DRD": 2.819,
+          "NRM": 0.022
+        }
+      },
+      "medium": {
+        "raw": {
+          "F-measure": 34.26,
+          "Precision": 20.767,
+          "Recall": 98.387,
+          "PSNR": 6.164,
+          "DRD": 59.751,
+          "NRM": 0.137
+        },
+        "pipeline": {
+          "F-measure": 74.809,
+          "Precision": 62.301,
+          "Recall": 93.61,
+          "PSNR": 13.946,
+          "DRD": 6.572,
+          "NRM": 0.051
+        }
+      },
+      "heavy": {
+        "raw": {
+          "F-measure": 25.893,
+          "Precision": 15.104,
+          "Recall": 91.245,
+          "PSNR": 4.914,
+          "DRD": 84.091,
+          "NRM": 0.214
+        },
+        "pipeline": {
+          "F-measure": 68.596,
+          "Precision": 55.02,
+          "Recall": 91.136,
+          "PSNR": 12.887,
+          "DRD": 9.349,
+          "NRM": 0.069
+        }
+      }
+    },
+    "iterative": {
+      "light": {
+        "raw": {
+          "F-measure": 62.7,
+          "Precision": 47.414,
+          "Recall": 99.029,
+          "PSNR": 11.338,
+          "DRD": 20.34,
+          "NRM": 0.052
+        },
+        "pipeline": {
+          "F-measure": 87.194,
+          "Precision": 78.849,
+          "Recall": 97.526,
+          "PSNR": 17.2,
+          "DRD": 2.864,
+          "NRM": 0.022
+        }
+      },
+      "medium": {
+        "raw": {
+          "F-measure": 33.608,
+          "Precision": 20.291,
+          "Recall": 98.561,
+          "PSNR": 6.027,
+          "DRD": 61.876,
+          "NRM": 0.141
+        },
+        "pipeline": {
+          "F-measure": 74.445,
+          "Precision": 61.705,
+          "Recall": 93.824,
+          "PSNR": 13.852,
+          "DRD": 6.751,
+          "NRM": 0.051
+        }
+      },
+      "heavy": {
+        "raw": {
+          "F-measure": 25.572,
+          "Precision": 14.871,
+          "Recall": 91.745,
+          "PSNR": 4.818,
+          "DRD": 85.968,
+          "NRM": 0.215
+        },
+        "pipeline": {
+          "F-measure": 68.442,
+          "Precision": 54.741,
+          "Recall": 91.354,
+          "PSNR": 12.848,
+          "DRD": 9.47,
+          "NRM": 0.068
+        }
+      }
+    },
+    "niblack": {
+      "light": {
+        "raw": {
+          "F-measure": 45.877,
+          "Precision": 29.819,
+          "Recall": 99.504,
+          "PSNR": 8.047,
+          "DRD": 38.484,
+          "NRM": 0.086
+        },
+        "pipeline": {
+          "F-measure": 51.765,
+          "Precision": 35.084,
+          "Recall": 98.809,
+          "PSNR": 9.105,
+          "DRD": 29.276,
+          "NRM": 0.071
+        }
+      },
+      "medium": {
+        "raw": {
+          "F-measure": 43.746,
+          "Precision": 28.085,
+          "Recall": 99.002,
+          "PSNR": 7.88,
+          "DRD": 39.388,
+          "NRM": 0.092
+        },
+        "pipeline": {
+          "F-measure": 45.804,
+          "Precision": 30.133,
+          "Recall": 95.54,
+          "PSNR": 8.396,
+          "DRD": 33.98,
+          "NRM": 0.098
+        }
+      },
+      "heavy": {
+        "raw": {
+          "F-measure": 40.378,
+          "Precision": 25.558,
+          "Recall": 96.237,
+          "PSNR": 7.562,
+          "DRD": 43.888,
+          "NRM": 0.111
+        },
+        "pipeline": {
+          "F-measure": 42.951,
+          "Precision": 27.782,
+          "Recall": 94.65,
+          "PSNR": 8.095,
+          "DRD": 37.913,
+          "NRM": 0.108
+        }
+      }
+    },
+    "sauvola": {
+      "light": {
+        "raw": {
+          "F-measure": 87.965,
+          "Precision": 80.428,
+          "Recall": 97.081,
+          "PSNR": 17.559,
+          "DRD": 3.08,
+          "NRM": 0.023
+        },
+        "pipeline": {
+          "F-measure": 85.398,
+          "Precision": 75.659,
+          "Recall": 98.017,
+          "PSNR": 16.509,
+          "DRD": 3.444,
+          "NRM": 0.021
+        }
+      },
+      "medium": {
+        "raw": {
+          "F-measure": 78.03,
+          "Precision": 72.731,
+          "Recall": 84.273,
+          "PSNR": 15.21,
+          "DRD": 5.006,
+          "NRM": 0.09
+        },
+        "pipeline": {
+          "F-measure": 78.377,
+          "Precision": 70.037,
+          "Recall": 88.999,
+          "PSNR": 15.032,
+          "DRD": 4.766,
+          "NRM": 0.068
+        }
+      },
+      "heavy": {
+        "raw": {
+          "F-measure": 62.931,
+          "Precision": 62.459,
+          "Recall": 63.706,
+          "PSNR": 13.379,
+          "DRD": 8.203,
+          "NRM": 0.194
+        },
+        "pipeline": {
+          "F-measure": 73.245,
+          "Precision": 71.499,
+          "Recall": 75.22,
+          "PSNR": 14.709,
+          "DRD": 4.924,
+          "NRM": 0.134
+        }
+      }
+    },
+    "wolf": {
+      "light": {
+        "raw": {
+          "F-measure": 86.144,
+          "Precision": 76.895,
+          "Recall": 97.984,
+          "PSNR": 16.796,
+          "DRD": 3.564,
+          "NRM": 0.021
+        },
+        "pipeline": {
+          "F-measure": 85.204,
+          "Precision": 75.399,
+          "Recall": 97.954,
+          "PSNR": 16.447,
+          "DRD": 3.46,
+          "NRM": 0.022
+        }
+      },
+      "medium": {
+        "raw": {
+          "F-measure": 73.428,
+          "Precision": 77.139,
+          "Recall": 70.328,
+          "PSNR": 14.94,
+          "DRD": 4.781,
+          "NRM": 0.156
+        },
+        "pipeline": {
+          "F-measure": 75.179,
+          "Precision": 84.411,
+          "Recall": 68.051,
+          "PSNR": 15.429,
+          "DRD": 3.578,
+          "NRM": 0.164
+        }
+      },
+      "heavy": {
+        "raw": {
+          "F-measure": 38.204,
+          "Precision": 62.85,
+          "Recall": 27.968,
+          "PSNR": 12.64,
+          "DRD": 8.774,
+          "NRM": 0.366
+        },
+        "pipeline": {
+          "F-measure": 40.161,
+          "Precision": 91.084,
+          "Recall": 26.17,
+          "PSNR": 13.285,
+          "DRD": 6.658,
+          "NRM": 0.37
+        }
+      }
+    },
+    "adaptive": {
+      "light": {
+        "raw": {
+          "F-measure": 79.531,
+          "Precision": 66.439,
+          "Recall": 99.084,
+          "PSNR": 14.688,
+          "DRD": 6.592,
+          "NRM": 0.023
+        },
+        "pipeline": {
+          "F-measure": 79.369,
+          "Precision": 66.304,
+          "Recall": 98.853,
+          "PSNR": 14.647,
+          "DRD": 5.822,
+          "NRM": 0.024
+        }
+      },
+      "medium": {
+        "raw": {
+          "F-measure": 73.46,
+          "Precision": 59.483,
+          "Recall": 96.09,
+          "PSNR": 13.531,
+          "DRD": 8.505,
+          "NRM": 0.042
+        },
+        "pipeline": {
+          "F-measure": 71.028,
+          "Precision": 56.656,
+          "Recall": 95.17,
+          "PSNR": 13.041,
+          "DRD": 8.676,
+          "NRM": 0.049
+        }
+      },
+      "heavy": {
+        "raw": {
+          "F-measure": 64.953,
+          "Precision": 52.735,
+          "Recall": 84.698,
+          "PSNR": 12.498,
+          "DRD": 11.547,
+          "NRM": 0.102
+        },
+        "pipeline": {
+          "F-measure": 66.054,
+          "Precision": 51.214,
+          "Recall": 93.032,
+          "PSNR": 12.295,
+          "DRD": 11.406,
+          "NRM": 0.064
+        }
+      }
+    }
+  },
+  "ablation": {
+    "Full pipeline": {
+      "light": 85.4,
+      "medium": 78.38,
+      "heavy": 73.25
+    },
+    "– deskew/crop only (no enhancement)": {
+      "light": 87.96,
+      "medium": 78.03,
+      "heavy": 62.93
+    },
+    "– no illumination correction": {
+      "light": 86.41,
+      "medium": 75.15,
+      "heavy": 64.05
+    },
+    "– no FFT fibre removal": {
+      "light": 84.96,
+      "medium": 78.19,
+      "heavy": 73.34
+    },
+    "– no denoising": {
+      "light": 85.36,
+      "medium": 78.33,
+      "heavy": 73.3
+    },
+    "– no gamma": {
+      "light": 88.47,
+      "medium": 79.42,
+      "heavy": 69.65
+    },
+    "+ CLAHE (clip 2)": {
+      "light": 77.17,
+      "medium": 70.55,
+      "heavy": 66.78
+    },
+    "– no crack inpainting": {
+      "light": 83.64,
+      "medium": 76.14,
+      "heavy": 67.25
+    }
+  },
+  "stage_contrast": {
+    "light": {
+      "gray": 2.383,
+      "normalized": 2.913,
+      "defibre": 3.073,
+      "contrast": 3.283,
+      "inpainted": 3.172
+    },
+    "medium": {
+      "gray": 1.473,
+      "normalized": 2.065,
+      "defibre": 2.202,
+      "contrast": 2.322,
+      "inpainted": 2.101
+    },
+    "heavy": {
+      "gray": 0.871,
+      "normalized": 1.472,
+      "defibre": 1.514,
+      "contrast": 1.602,
+      "inpainted": 1.593
+    }
+  },
+  "checks": {
+    "skew_error_deg_mean": 0.117,
+    "crack_iou_mean": 0.76,
+    "vein_detect_rate": 0.917,
+    "vein_period_error_px": 0.548,
+    "line_count_accuracy": 1.0,
+    "runtime_s_mean": 0.46
+  }
+}

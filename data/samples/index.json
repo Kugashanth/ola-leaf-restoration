@@ -1,0 +1,104 @@
+[
+  {
+    "id": "leaf-light-11",
+    "title": "Light damage \u00b7 #11",
+    "severity": "light",
+    "image": "leaf-light-11.png",
+    "gt": "leaf-light-11_gt.png",
+    "meta": {
+      "seed": 11,
+      "severity": "light",
+      "skew_deg": -0.14,
+      "fibre_period_px": 8.46,
+      "lines": 4,
+      "holes": 2,
+      "cracks": 1,
+      "stains": 2
+    }
+  },
+  {
+    "id": "leaf-light-12",
+    "title": "Light damage \u00b7 #12",
+    "severity": "light",
+    "image": "leaf-light-12.png",
+    "gt": "leaf-light-12_gt.png",
+    "meta": {
+      "seed": 12,
+      "severity": "light",
+      "skew_deg": -2.21,
+      "fibre_period_px": 7.67,
+      "lines": 4,
+      "holes": 2,
+      "cracks": 1,
+      "stains": 2
+    }
+  },
+  {
+    "id": "leaf-medium-21",
+    "title": "Medium damage \u00b7 #21",
+    "severity": "medium",
+    "image": "leaf-medium-21.png",
+    "gt": "leaf-medium-21_gt.png",
+    "meta": {
+      "seed": 21,
+      "severity": "medium",
+      "skew_deg": -1.58,
+      "fibre_period_px": 6.73,
+      "lines": 4,
+      "holes": 2,
+      "cracks": 3,
+      "stains": 4
+    }
+  },
+  {
+    "id": "leaf-medium-22",
+    "title": "Medium damage \u00b7 #22",
+    "severity": "medium",
+    "image": "leaf-medium-22.png",
+    "gt": "leaf-medium-22_gt.png",
+    "meta": {
+      "seed": 22,
+      "severity": "medium",
+      "skew_deg": -3.07,
+      "fibre_period_px": 7.22,
+      "lines": 4,
+      "holes": 2,
+      "cracks": 3,
+      "stains": 4
+    }
+  },
+  {
+    "id": "leaf-heavy-31",
+    "title": "Heavy damage \u00b7 #31",
+    "severity": "heavy",
+    "image": "leaf-heavy-31.png",
+    "gt": "leaf-heavy-31_gt.png",
+    "meta": {
+      "seed": 31,
+      "severity": "heavy",
+      "skew_deg": 2.16,
+      "fibre_period_px": 6.95,
+      "lines": 4,
+      "holes": 2,
+      "cracks": 5,
+      "stains": 7
+    }
+  },
+  {
+    "id": "leaf-heavy-32",
+    "title": "Heavy damage \u00b7 #32",
+    "severity": "heavy",
+    "image": "leaf-heavy-32.png",
+    "gt": "leaf-heavy-32_gt.png",
+    "meta": {
+      "seed": 32,
+      "severity": "heavy",
+      "skew_deg": -3.5,
+      "fibre_period_px": 8.09,
+      "lines": 4,
+      "holes": 2,
+      "cracks": 5,
+      "stains": 7
+    }
+  }
+]
